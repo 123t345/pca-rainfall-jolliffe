@@ -14,12 +14,11 @@ This is my part (Paper 3) of a three-person team research project for CS481. My 
 - **Choosing components by their link to rain beats choosing by size.** With 6 components, the rain-ranked model has a test RMSE of 0.745 against 0.761 for the variance-ranked one, and it also beats the 95% rule with 11 components (0.755).
 - **The usual rules keep too few components here.** The 80/90/95% rules keep 6, 9 and 11 components; cross-validation picks 15.
 
-![Sensor variance vs rain signal for each component](figures/fig4_variance_vs_rain_train_test.png)
+![Sensor variance vs rain signal for each component](figures/figures/fig4_variance_vs_rain_train_test.png)
 
 *Light bars: share of sensor variance. Dark bars: share of rain information in the training and test years. The shaded area is what the 90% rule throws away.*
 
-![Test error at equal size for both ways of ranking components](figures/fig5_equal_size_ranking.png)
-
+![Test error at equal size for both ways of ranking components](figures/figures/fig5_equal_size_ranking.png)
 *Test error (lower is better) for models using the same number of components, ranked by variance (usual) or by link to rain (Jolliffe).*
 
 ## Data
